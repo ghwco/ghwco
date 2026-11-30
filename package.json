@@ -12,7 +12,7 @@
     "collect": "bash scripts/collect.sh"
   },
   "devDependencies": {
-    "tinacms": "^2.7.0",
-    "@tinacms/cli": "^1.9.0"
+    "tinacms": "^3.13.0",
+    "@tinacms/cli": "~2.7.0"
   }
 }
